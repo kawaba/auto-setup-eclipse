@@ -299,9 +299,9 @@ input[type="checkbox"]:disabled {
 }
 
 /* =========================================================
-   エラーメッセージ（class="msg"）
+   エラーメッセージ（class="error-msg"）
    ========================================================= */
-.msg {
+.error-msg {
     display: block;
     color: #e74c3c;
     font-size: 0.85rem;
@@ -418,4 +418,69 @@ td.右揃え {
 
 td.左揃え {
     text-align: left;
+}
+
+/* =========================================================
+   一覧表（class="表"）
+   例：<table class="表">
+         <tr><th>名前</th><th>年齢</th><th>メール</th></tr>
+         <tr th:each="m : ${members}">
+           <td th:text="${m.name}"></td> ...
+         </tr>
+       </table>
+   1行目の <th> を表頭（項目名）、2行目以降をデータ行として表示する
+   ========================================================= */
+table.表 {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 24px;
+    background: #ffffff;
+    border-collapse: separate;   /* 角丸を効かせるため */
+    border-spacing: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+table.表 tr {
+    border-bottom: none;
+}
+
+/* ---------- 表頭（項目名） ---------- */
+table.表 th {
+    padding: 12px 16px;
+    background-color: #3498db;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* ---------- データセル ----------
+   入力フォーム用の td:first-child（項目名：太字・幅25%）や
+   td:last-child（幅75%）の設定を打ち消して、列の幅を内容に合わせる */
+table.表 td,
+table.表 td:first-child,
+table.表 td:last-child {
+    width: auto;
+    padding: 12px 16px;
+    font-weight: normal;
+    color: #333;
+    white-space: normal;
+    overflow-wrap: anywhere;     /* 長いメールアドレスなどで表がはみ出さないように */
+    border-bottom: 1px solid #eaeaea;
+}
+
+table.表 tr:last-child td {
+    border-bottom: none;
+}
+
+/* 1行おきに背景色を付けて見やすくする */
+table.表 tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+/* マウスを乗せた行を強調する */
+table.表 tr:hover td {
+    background-color: #eef6fc;
 }
