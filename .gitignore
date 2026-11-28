@@ -1,0 +1,13 @@
+# Eclipse workspace metadata: keep settings only
+eclipse-2026/workspace*/.metadata/*
+!eclipse-2026/workspace*/.metadata/version.ini
+!eclipse-2026/workspace*/.metadata/.plugins/
+eclipse-2026/workspace*/.metadata/.plugins/*
+!eclipse-2026/workspace*/.metadata/.plugins/org.eclipse.core.runtime/
+!eclipse-2026/workspace*/.metadata/.plugins/org.eclipse.e4.workbench/
+eclipse-2026/workspace*/.metadata/.plugins/org.eclipse.e4.workbench/*
+!eclipse-2026/workspace*/.metadata/.plugins/org.eclipse.e4.workbench/workbench.xmi
+eclipse-2026/workspace*/.metadata/.plugins/org.eclipse.core.runtime/.settings/org.eclipse.ui.browser.prefs
+
+# Build output
+target/

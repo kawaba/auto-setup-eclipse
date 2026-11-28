@@ -1,14 +1,6 @@
-#Eclipse Preferences - Font, Color, and Java 25 Compiler Settings
+#Wed Oct 07 22:50:32 JST 2026
 \!/=
 /instance/org.eclipse.core.resources/encoding=UTF-8
-/instance/org.eclipse.e4.ui.css.swt.theme/themeid=org.eclipse.e4.ui.css.theme.e4_default
-/instance/org.eclipse.e4.ui.workbench.renderers.swt/HIDE_ICONS_FOR_VIEW_TABS=false
-/instance/org.eclipse.e4.ui.workbench.renderers.swt/SHOW_DIRTY_INDICATOR_ON_TABS=true
-/instance/org.eclipse.e4.ui.workbench.renderers.swt/SHOW_FULL_TEXT_FOR_VIEW_TABS=false
-/instance/org.eclipse.e4.ui.workbench.renderers.swt/enableMRU=true
-/instance/org.eclipse.e4.ui.workbench.renderers.swt/themeEnabled=true
-/instance/org.eclipse.egit.core/core_autoIgnoreDerivedResources=false
-/instance/org.eclipse.jdt.core/org.eclipse.jdt.core.codeComplete.visibilityCheck=enabled
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.codegen.inlineJsrBytecode=enabled
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.codegen.targetPlatform=25
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.compliance=25
@@ -21,7 +13,6 @@
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.taskCaseSensitive=enabled
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.taskPriorities=NORMAL,HIGH,NORMAL
 /instance/org.eclipse.jdt.core/org.eclipse.jdt.core.compiler.taskTags=TODO,FIXME,XXX
-/instance/org.eclipse.jdt.ui/content_assist_favorite_static_members=org.assertj.core.api.Assertions.*;org.mockito.Matchers.*;org.mockito.Mockito.*;org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestBuilders.*;org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.*;org.springframework.security.test.web.servlet.response.SecurityMockMvcResultMatchers.*;org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurers.*;org.springframework.restdocs.mockmvc.MockMvcRestDocumentation.*;org.springframework.test.web.client.match.MockRestRequestMatchers.*;org.springframework.test.web.client.response.MockRestResponseCreators.*;org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;org.springframework.test.web.servlet.result.MockMvcResultHandlers.*;org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;org.hamcrest.CoreMatchers.*;org.junit.Assert.*
 /instance/org.eclipse.jdt.ui/content_assist_proposals_background=255,255,255
 /instance/org.eclipse.jdt.ui/content_assist_proposals_foreground=0,0,0
 /instance/org.eclipse.jdt.ui/semanticHighlighting.staticField.bold=true
@@ -33,11 +24,6 @@
 /instance/org.eclipse.jdt.ui/semanticHighlighting.staticMethodInvocation.color=0,128,255
 /instance/org.eclipse.jdt.ui/semanticHighlighting.staticMethodInvocation.italic=false
 /instance/org.eclipse.jdt.ui/sourceHoverBackgroundColor=255,255,225
-/instance/org.eclipse.m2e.apt/org.eclipse.m2e.apt.mode=jdt_apt
-/instance/org.eclipse.ui.ide/quickStart=false
-/instance/org.eclipse.ui.ide/tipsAndTricks=true
-/instance/org.eclipse.ui.workbench/ENABLED_DECORATORS=org.eclipse.m2e.core.mavenVersionDecorator\:false,org.eclipse.wst.server.ui.decorator\:false,org.eclipse.ui.LinkedResourceDecorator\:true,org.eclipse.ui.SymlinkDecorator\:true,org.eclipse.ui.VirtualResourceDecorator\:true,org.eclipse.ui.ContentTypeDecorator\:true,org.eclipse.ui.ResourceFilterDecorator\:false,org.eclipse.mylyn.context.ui.decorator.interest\:true,org.eclipse.wst.json.bower.ui.bower\:true,org.eclipse.wst.json.bower.ui.bowerrc\:true,org.eclipse.wst.json.eslint.ui.ESLint\:true,org.eclipse.wst.json.jshint.ui.jshint\:true,org.eclipse.wst.json.npm.ui.NPM\:true,org.eclipse.debug.ui.prototype.decorator\:true,org.eclipse.mylyn.tasks.ui.decorators.task\:true,org.eclipse.jdt.ui.override.decorator\:true,org.eclipse.jdt.ui.interface.decorator\:true,org.eclipse.jdt.ui.buildpath.decorator\:true,org.eclipse.jdt.internal.ui.without.test.code.decorator\:true,org.eclipse.m2e.core.maven2decorator\:true,org.eclipse.mylyn.team.ui.changeset.decorator\:true,org.eclipse.wst.server.ui.navigatorDecorator\:true,org.eclipse.buildship.ui.gradledecorator\:true,org.eclipse.eclemma.ui.coverageDecorator\:false,org.eclipse.egit.ui.internal.decorators.GitLightweightDecorator\:true,org.eclipse.egit.ui.internal.repository.RepositoryTreeNodeDecorator\:true,org.springframework.ide.eclipse.boot.ui.DevtoolsProjectDecorator\:true,
-/instance/org.eclipse.ui.workbench/PLUGINS_NOT_ACTIVATED_ON_STARTUP=;org.eclipse.m2e.discovery;
 /instance/org.eclipse.ui.workbench/org.eclipse.compare.contentmergeviewer.TextMergeViewer=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/org.eclipse.debug.ui.DetailPaneFont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/org.eclipse.debug.ui.MemoryViewTableFont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
@@ -46,8 +32,6 @@
 /instance/org.eclipse.ui.workbench/org.eclipse.egit.ui.CommitMessageFont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/org.eclipse.egit.ui.DiffHeadlineFont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/org.eclipse.jdt.internal.ui.compare.JavaMergeViewer=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|-128|3|2|1|49|PlemolJP HS;
-/instance/org.eclipse.ui.workbench/org.eclipse.jdt.internal.ui.compare.PropertiesFileMergeViewer=1|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N-R|4.0|0|WINDOWS|1|0|0|0|0|0|0|0|0|1|0|0|0|0|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N-R;
-/instance/org.eclipse.ui.workbench/org.eclipse.jdt.ui.PropertiesFileEditor.textfont=1|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N-R|4.0|0|WINDOWS|1|0|0|0|0|0|0|0|0|1|0|0|0|0|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N-R;
 /instance/org.eclipse.ui.workbench/org.eclipse.jdt.ui.editors.textfont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|-128|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/org.eclipse.jdt.ui.javadocfont=1|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N|14.25|0|WINDOWS|1|-19|0|0|0|400|0|0|0|-128|3|2|1|17|UD \u30C7\u30B8\u30BF\u30EB \u6559\u79D1\u66F8\u4F53 N;
 /instance/org.eclipse.ui.workbench/org.eclipse.jface.textfont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
@@ -60,17 +44,11 @@
 /instance/org.eclipse.ui.workbench/org.eclipse.ui.workbench.INACTIVE_TAB_BG_START=248,248,248
 /instance/org.eclipse.ui.workbench/org.eclipse.wst.sse.ui.textfont=1|PlemolJP HS|12.0|0|WINDOWS|1|-16|0|0|0|400|0|0|0|-128|3|2|1|49|PlemolJP HS;
 /instance/org.eclipse.ui.workbench/terminal.views.view.font.definition=1|PlemolJP HS|10.0|0|WINDOWS|1|-13|0|0|0|400|0|0|0|0|3|2|1|49|PlemolJP HS;
-/instance/org.eclipse.ui/showIntro=false
 /instance/org.eclipse.wst.css.ui/CLASS=\#3f7f7f | null | false | false | false | false
 /instance/org.eclipse.wst.css.ui/ID=\#3f7f7f | null | false | false | false | false
 /instance/org.eclipse.wst.css.ui/PROPERTY_VALUE=\#2a00e1 | null | false | false | false | false
 /instance/org.eclipse.wst.css.ui/PSEUDO=\#3f7f7f | null | false | false | false | false
 /instance/org.eclipse.wst.css.ui/STRING=\#2a00e1 | null | false | false | false | false
 /instance/org.eclipse.wst.css.ui/URI=\#2a00e1 | null | false | false | false | false
-/instance/org.eclipse.wst.html.ui/newFileTemplateName=\u65B0\u898F HTML \u30D5\u30A1\u30A4\u30EB (5)
 /instance/org.eclipse.wst.html.ui/tagAttributeValue=\#2a00ff | null | false | false | false | false
-/instance/org.eclipse.wst.jsdt.ui/fontPropagated=true
-/instance/org.eclipse.wst.server.core/module-start-timeout=300000
-/instance/org.springframework.ide.eclipse.boot.dash/toggle-filters\:enableRegexFilter=false
-/instance/org.springframework.ide.eclipse.imports/org.springframework.ide.eclipse.imports.importStaticsInstanceScope=true
 file_export_version=3.0
