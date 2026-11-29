@@ -1,7 +1,7 @@
 ﻿# Gemini SKILL用 ガイドライン（共通）— SPD → Spring Boot コード生成用
 
 > **このファイルは自動生成したものである。直接編集しないこと。**
-> 元：`SpringBoot/GitHub-Copilot/copilot-instructions.md` v1.10.0、`instructions/spd-core.instructions.md`（SPD-CORE v2.18.0）
+> 元：`SpringBoot/GitHub-Copilot/copilot-instructions.md` v1.11.0、`instructions/spd-core.instructions.md`（SPD-CORE v2.18.0）
 > 変換：`SpringBoot/Gemini-skill/build/build-skill.ps1`
 > スキルの本体 `SKILL.md` と組み合わせて使う。
 
@@ -307,8 +307,8 @@ SPDを書いてから、もう一度渡してください。
 - **整数へ四捨五入する場合**（小数点以下0桁）は、`Math.round()` を使用すること。
 - `Tools.round` の代わりに `Math.round`・`BigDecimal`・`String.format` による丸めを使わないこと。
 - SPD記法の設計図からコード生成する場合は、`ガイドライン-共通.txt` を確認すること。
-- **Web層（コントローラー・サービス・リポジトリ・エンティティ）を生成する場合は、`ガイドライン-SpringBoot.txt` を確認すること。**
-- **Thymeleafテンプレートを生成する場合は、`ガイドライン-Thymeleaf.txt` を確認すること。**
+- **Web層（コントローラー・サービス・リポジトリ・エンティティ・フォーム）と設定ファイルを生成する場合は、`ガイドライン-SpringBoot.txt` を生成の前に必ず読むこと（自動では読み込まれない。`## 10`）。**
+- **Thymeleafテンプレートを生成する場合は、`ガイドライン-Thymeleaf.txt` を生成の前に必ず読むこと（自動では読み込まれない。`## 10`）。**
 - **コードを書き始める前に、`未記入判定: 名前=記入済み 名前=未記入 …` の1行を出力すること**（`## 0.3.6`）。次の `◇判定:` の1行も出す場合は、`未記入判定:` を先、`◇判定:` を後にする。
 - **SPDに `◇` が複数ある場合は、コードを書き始める前に、次の形式の1行だけを出力し、その直後にコードを生成すること。**
     - 形式：`◇判定: 1=if 2=elif 3=if …`（`◇` の出現順に通し番号を付け、`if` か `elif`（＝直上への `else if` 連結）かだけを並べる）
@@ -615,8 +615,6 @@ model.addAttribute("memberList", ...);
   フォームオブジェクト（`## 11.3`）は、引数の変数名が渡した名前になる。
 - 逆に「テンプレートに渡す」にあってテンプレートが使っていない名前は、報告の対象としない
   （将来の拡張のために置かれている場合があるため）。
-
----
 
 # SPD記法からのコード生成（共通コア）
 

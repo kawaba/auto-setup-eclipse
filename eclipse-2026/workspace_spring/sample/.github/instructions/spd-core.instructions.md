@@ -16,10 +16,10 @@ description: SPD記法の読み方とJavaコード生成の共通規約。記号
 >   の中の節を指す（このファイルには含まれない）。
 > - **この文書の例で使っている `System.out.println` / `System.out.printf` は、
 >   SPDの記法を示すための汎用的な表記である。** このワークスペース（Spring Boot）では
->   Web層でのコンソール出力を禁止しており、`springboot-java.instructions.md` の
+>   Web層でのコンソール出力を禁止しており、`springboot-java.md` の
 >   `## 20.7`（ロガーを使う）が**この文書の例より優先する**。
 > - 旧 `## 9.7`（Javaコード生成規約）は、環境依存のため、このファイルには含まれない。
->   `springboot-java.instructions.md` の `## 20.7` を参照すること。
+>   `springboot-java.md` の `## 20.7` を参照すること。
 
 ## 9. SPD記法からのコード生成
 
@@ -1678,7 +1678,7 @@ public abstract int kai_hi();
 ### 9.8 完全な変換例
 
 > この例はSPDの**配置ルール**（冒頭に1つのブロックコメントとして残す）を示すための汎用例である。
-> Web層（コントローラ・サービス）の変換例は `springboot-java.instructions.md` を参照すること。
+> Web層（コントローラ・サービス）の変換例は `springboot-java.md` を参照すること。
 
 **SPD**
 ```

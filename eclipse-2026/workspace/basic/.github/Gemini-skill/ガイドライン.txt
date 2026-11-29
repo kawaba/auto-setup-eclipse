@@ -1,7 +1,7 @@
 ﻿# Gemini SKILL用 ガイドライン（SPD → Javaコード生成用）
 
 このプロジェクトで Gemini SKILL がコード生成・修正を行う際の共通ルールです。
-（規約の内容は `Java/GitHub-Copilot/copilot-instructions.md` v2.18.0 と同一。更新履歴は同ファイルを参照）
+（規約の内容は `Java/GitHub-Copilot/copilot-instructions.md` v2.18.1 と同一。更新履歴は `Java/GitHub-Copilot/CHANGELOG.md` を参照）
 
 > **このファイルの適用対象：SPD記法の設計図からのJavaコード生成専用。**
 > 要件定義（文章・箇条書き）からのコード生成規約は、このファイルに含まれない。
