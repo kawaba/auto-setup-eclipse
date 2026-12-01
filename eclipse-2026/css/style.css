@@ -431,8 +431,9 @@ td.左揃え {
    1行目の <th> を表頭（項目名）、2行目以降をデータ行として表示する
    ========================================================= */
 table.表 {
-    width: 100%;
-    max-width: 600px;
+    width: auto;                 /* 列の幅は内容に合わせる */
+    min-width: min(600px, 100%); /* 小さな表もフォームと同じ幅を確保する */
+    max-width: 100%;             /* body > table の 600px 制限を外し、画面幅まで広げる */
     margin-bottom: 24px;
     background: #ffffff;
     border-collapse: separate;   /* 角丸を効かせるため */
@@ -467,7 +468,7 @@ table.表 td:last-child {
     font-weight: normal;
     color: #333;
     white-space: normal;
-    overflow-wrap: anywhere;     /* 長いメールアドレスなどで表がはみ出さないように */
+    overflow-wrap: break-word;   /* 長い英数字は、はみ出すときだけ折り返す（anywhere だと列が1文字幅まで縮む） */
     border-bottom: 1px solid #eaeaea;
 }
 
