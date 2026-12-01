@@ -319,7 +319,7 @@ int taxIncluded = (int) Math.round(price * 1.1);
 - [ ] `@自動採番` を `@主キー` の `Long`・`Integer` だけに付けたか。`@文字数(N)` を `String`、`@精度(P, S)` を `BigDecimal` だけに付け、ほかを報告したか
 - [ ] 主キーを対象とするエンティティの `等値判定` を、id が `null` でないときだけ等しいとする `equals` と、一定の値を返す `hashCode` で生成したか
 - [ ] `多対一`・`一対一` の関連に `fetch = FetchType.LAZY` を付けたか
-- [ ] `@値コレクション` のフィールドに `@ElementCollection` だけを付けたか
+- [ ] `@値コレクション` のフィールドに `@ElementCollection(fetch = FetchType.EAGER)` だけを付けたか
 - [ ] 日付・時刻のフィールドに `@Temporal` を付けていないか。`Date`・`Calendar` が書かれていた場合、生成せずに報告したか
 
 ### フォーム（`## 20.6`）
