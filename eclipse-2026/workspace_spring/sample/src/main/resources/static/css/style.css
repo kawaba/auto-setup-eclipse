@@ -368,13 +368,15 @@ form > a {
 }
 
 /* =========================================================
-   リンクをボタン風に表示する（class="ボタン風"）
+   リンクをボタン風に表示する
+   （class="ボタン風" / "ボタン風青" / "ボタン風緑" / "ボタン風赤"）
    例：<a href="/list" class="ボタン風">一覧に戻る</a>
-   「戻る」「キャンセル」用：補助ボタン（type="reset"/"button"）と同じ見た目にする
+   色なしの「ボタン風」は灰色で、「戻る」「キャンセル」用の補助ボタン（type="reset"/"button"）と同じ見た目にする。
+   青は送信ボタンと同じ色。
    ========================================================= */
-a.ボタン風,
-a.ボタン風:link,
-a.ボタン風:visited {
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤),
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤):link,
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤):visited {
     display: inline-block;
     padding: 10px 24px;
     font-family: inherit;
@@ -392,16 +394,101 @@ a.ボタン風:visited {
     transition: background-color 0.2s;
 }
 
-a.ボタン風:hover,
-a.ボタン風:active {
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤):hover,
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤):active {
     background-color: #7f8c8d;
     color: #ffffff;
     text-decoration: none;
 }
 
-a.ボタン風:focus-visible {
+a:is(.ボタン風, .ボタン風青, .ボタン風緑, .ボタン風赤):focus-visible {
     outline: none;
     box-shadow: 0 0 0 3px rgba(149, 165, 166, 0.4);
+}
+
+/* =========================================================
+   小さなボタン風のリンク（一覧表の「編集」「削除」など）
+   （class="小ボタン風" / "小ボタン風青" / "小ボタン風緑" / "小ボタン風赤"）
+   例：<a th:href="@{/book/{id}/edit(id=${book.id})}" class="小ボタン風青">編集</a>
+   文字だけの列と並べても行の高さが変わらないよう、上下の余白を小さくする。
+   色なしの「小ボタン風」は灰色。
+   ========================================================= */
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤),
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤):link,
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤):visited {
+    display: inline-block;
+    padding: 1px 10px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: bold;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;          /* 狭い列でも「編集」を折り返さない */
+    vertical-align: middle;
+    border: none;
+    border-radius: 4px;
+    background-color: #95a5a6;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤):hover,
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤):active {
+    background-color: #7f8c8d;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤):focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(149, 165, 166, 0.4);
+}
+
+/* 小ボタン風を並べたときのすき間 */
+a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤) + a:is(.小ボタン風, .小ボタン風青, .小ボタン風緑, .小ボタン風赤) {
+    margin-left: 4px;
+}
+
+/* ---------- 色（ボタン風・小ボタン風で共通） ---------- */
+a:is(.ボタン風青, .小ボタン風青),
+a:is(.ボタン風青, .小ボタン風青):link,
+a:is(.ボタン風青, .小ボタン風青):visited {
+    background-color: #3498db;
+}
+a:is(.ボタン風青, .小ボタン風青):hover,
+a:is(.ボタン風青, .小ボタン風青):active {
+    background-color: #2980b9;
+}
+a:is(.ボタン風青, .小ボタン風青):focus-visible {
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.4);
+}
+
+a:is(.ボタン風緑, .小ボタン風緑),
+a:is(.ボタン風緑, .小ボタン風緑):link,
+a:is(.ボタン風緑, .小ボタン風緑):visited {
+    background-color: #27ae60;
+}
+a:is(.ボタン風緑, .小ボタン風緑):hover,
+a:is(.ボタン風緑, .小ボタン風緑):active {
+    background-color: #219150;
+}
+a:is(.ボタン風緑, .小ボタン風緑):focus-visible {
+    box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.4);
+}
+
+a:is(.ボタン風赤, .小ボタン風赤),
+a:is(.ボタン風赤, .小ボタン風赤):link,
+a:is(.ボタン風赤, .小ボタン風赤):visited {
+    background-color: #e74c3c;
+}
+a:is(.ボタン風赤, .小ボタン風赤):hover,
+a:is(.ボタン風赤, .小ボタン風赤):active {
+    background-color: #c0392b;
+}
+a:is(.ボタン風赤, .小ボタン風赤):focus-visible {
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.4);
 }
 
 /* =========================================================
