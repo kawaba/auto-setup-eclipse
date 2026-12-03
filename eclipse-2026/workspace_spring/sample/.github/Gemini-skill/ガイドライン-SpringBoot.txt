@@ -1,7 +1,7 @@
 ﻿# Gemini SKILL用 ガイドライン（Spring Boot）— `## 20.x`
 
 > **このファイルは自動生成したものである。直接編集しないこと。**
-> 元：`SpringBoot/GitHub-Copilot/spd-rules/springboot-java.md`（SPRINGBOOT-JAVA v3.2.0）
+> 元：`SpringBoot/GitHub-Copilot/spd-rules/springboot-java.md`（SPRINGBOOT-JAVA v3.3.0）
 > 変換：`SpringBoot/Gemini-skill/build/build-skill.ps1`
 > `## 0`〜`## 11` と `## 9.x` は `ガイドライン-共通.txt`、`## 30.x` は `ガイドライン-Thymeleaf.txt` にある。
 > 「ワークスペース」などの読み替えは、`ガイドライン-共通.txt` の冒頭の「読み替え」に従う。
@@ -1336,6 +1336,9 @@ package jp.kwebs.bookshop.entity;
 - タイトル行より前にある `※` の行で、`※` の後（前後の空白を除く）がJavaのパッケージ名の形
   （英小文字で始まる語を `.` でつないだもの。`jp.kwebs.bookshop.entity`）であるものを、パッケージ名として読む。
   `※パッケージ：jp.kwebs.bookshop.entity` と書いてもよい。
+- `spd-core` の `## 9.3` ルール8の形で、`/` の後にクラス名を続けてもよい（`※jp.kwebs.bookshop.entity/Book`）。
+  ただし、エンティティ・フォーム・リポジトリ・サービス・コントローラーのクラス名はタイトルで決まるので、書く必要はない。
+  タイトルの名前と違う場合は、タイトルの名前で生成し、報告ブロックの外で指摘する。
 - 書かれたパッケージ名を**そのまま** `package` 文にする。末尾の語（`entity` など）を下の表に合わせて直してはならない。
 - この行は `package` 文になるので、`// …` の行コメントには転記しない（`spd-core` の `## 9.3` ルール6の例外）。
   ファイル冒頭に残すSPDブロックには、この行も原文のまま含める。
